@@ -19,6 +19,33 @@ guiTypes = {
 			quadTextureSprite ="GFX_frontend_bg"
 			alwaystransparent = yes
 		}
+
+		iconType = {
+			name = "98_TB"
+			position = { x = -171 y = -270 }
+			spriteType = "GFX_98_TB"
+			centerposition = yes
+			orientation = CENTER_DOWN
+			scale = 0.8
+		}
+
+		iconType = {
+			name = "98_TB_R"
+			position = { x = -171 y = -270 }
+			spriteType = "GFX_98_TB_R"
+			centerposition = yes
+			orientation = LOWER_RIGHT
+			scale = 0.8
+		}
+
+		iconType = {
+			name = "98_TB_L"
+			position = { x = 202 y = -270 }
+			spriteType = "GFX_98_TB_L"
+			centerposition = yes
+			orientation = LOWER_LEFT
+			scale = 0.8
+		}
 		
 	}
 	
@@ -26,16 +53,15 @@ guiTypes = {
 		name = "owned_dlc_item"
 		size = { width = 50 height = 50 }
 		
-		buttonType =
-		{
-			position = { x = -230 y = 0 }
+		buttonType ={
+			position = { x = -2300 y = 0 }
 			name ="dlc_button"
 			spriteType = "GFX_frontend_banner_dlc018"
 		}
 		
 		iconType = {
 			name = "glowup"
-			position = { x = -50 y = -21 }
+			position = { x = -5000 y = -21 }
 			spriteType = "GFX_spirit_glow"
 			scale = 0.8
 			#hide = yes
@@ -44,7 +70,7 @@ guiTypes = {
 		buttonType = {
 			name = "owned_tick"
 			spriteType = "GFX_BPT_area_defense_setting_tick"
-			position = { x = -6 y = 1 }
+			position = { x = -6000 y = 1 }
 			Orientation = center_left
 			scale = 0.56
 			alwaysTransparent = yes
@@ -54,7 +80,7 @@ guiTypes = {
 		buttonType = {
 			name = "enabled_tick"
 			spriteType = "GFX_general_check"
-			position = { x = 28 y = 24 }
+			position = { x = 2800 y = 24 }
 			Orientation = center_left
 			alwaysTransparent = yes
 		}
@@ -65,9 +91,8 @@ guiTypes = {
 		name = "unowned_dlc_item"
 		size = { width = 50 height = 50 }
 		
-		buttonType =
-		{
-			position = { x = -230 y = 0 }
+		buttonType ={
+			position = { x = -2300 y = 0 }
 			name ="dlc_button"
 			spriteType = "GFX_frontend_banner_dlc018"
 		}
@@ -75,7 +100,7 @@ guiTypes = {
 		buttonType = {
 			name = "owned_tick"
 			spriteType = "GFX_BPT_area_defense_setting_tick"
-			position = { x = -6 y = 1 }
+			position = { x = -6000 y = 1 }
 			Orientation = center_left
 			scale = 0.56
 			alwaysTransparent = yes
@@ -85,7 +110,7 @@ guiTypes = {
 		buttonType = {
 			name = "enabled_tick"
 			spriteType = "GFX_general_check"
-			position = { x = 28 y = 24 }
+			position = { x = 28000 y = 24 }
 			Orientation = center_left
 			alwaysTransparent = yes
 		}
@@ -95,14 +120,14 @@ guiTypes = {
 	### MAIN MENU PANEL (DLC Ownership) 
 	containerWindowType = {
 		name  ="mainmenu_dlc_ownership"
-		position = { x=5 y =0 }
+		position = { x=50000 y =0 }
 		size = { width = 370 height = 582}
 		Orientation = lower_left
 		origo = lower_left
 		
 		gridBoxType = {
 			name = "potential_dlc_list"
-			position = { x = 0 y = 0}
+			position = { x = 9990 y = 0}
 			size = { width = 50 height = 300 }
 			#Orientation = upper_left
 			slotsize = {width=50 height=51 }
@@ -115,17 +140,18 @@ guiTypes = {
 	### MAIN MENU PANEL (upperleft)
 	containerWindowType = {
 		name  ="mainmenu_panel_upperleft"
-		position = { x=0 y =-200 }
-		show_position = { x=0 y =-1 }
+		position = { x=0 y =-2000 }
+		show_position = { x=0 y =0 }
 		animation_type = decelerated
 		animation_time = 1000
-		size = { width = 256 height = 768}
-		
-		iconType =
-		{
+		size = { width = 611 height = 304}
+		Orientation = center
+		#origo = center
+		iconType ={
 			name ="frontend_game_logo"
 			spriteType = "GFX_frontend_game_logo"
-			position = { x= 20 y = 20 }
+			position = { x= 0 y = 0 }
+			centerposition = yes
 		}
 		
 	}
@@ -150,32 +176,30 @@ guiTypes = {
 	containerWindowType = {
 		name ="mainmenu_panel_upperright"
 		position = { x=0 y =-1 }
-		show_position = { x=-256 y =-1 }
+		show_position = { x=-256000 y =-1 }
 		animation_type = decelerated
 		animation_time = 1000					
 		size = { width = 256 height = 768}
 		Orientation = upper_right
 
-		ButtonType = {
-			name = "achievements_button"
-			position = { x = -50 y = 25 }
-			quadTextureSprite ="achievements"
-			pdx_tooltip = "MENU_ACHIEVEMENTS"
-		}
+		#ButtonType = {
+			#name = "achievements_button"
+			#position = { x = -50 y = 25 }
+			#quadTextureSprite ="achievements"
+			#pdx_tooltip = "MENU_ACHIEVEMENTS"
+		#}
 
-		iconType =
-		{
-			name ="frontend_dev_logo"
-			spriteType = "GFX_frontend_dev_logo"
-			position = { x= 15 y = 15 }
-		}
+		#iconType ={
+			#name ="frontend_dev_logo"
+			#spriteType = "GFX_frontend_dev_logo"
+			#position = { x= 15 y = 15 }
+		#}
 		
-		iconType =
-		{
-			name ="pdx_int_logo"
-			spriteType = "GFX_pdx_int_logo"
-			position = { x= 135 y = 15 }
-		}		
+		#iconType ={
+			#name ="pdx_int_logo"
+			#spriteType = "GFX_pdx_int_logo"
+			#position = { x= 135 y = 15 }
+		#}		
 		
 	}		
 
@@ -279,10 +303,11 @@ guiTypes = {
 	### MAIN MENU PANEL (bottom)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		position = { x=0 y =0}
-		size = { width = 320 height = 450 }
-		Orientation = CENTER
-		Origo = center		
+		position = { x=0 y =-60}
+		size = { width = 332 height = 559 }
+		Orientation = lower_left
+		Origo = lower_left		
+		
 
 		positionType = {
 			name = "subscription_size"
@@ -291,14 +316,45 @@ guiTypes = {
 				
 		background = {
 			name = "Background"		
-			quadTextureSprite ="GFX_tiled_window"
+			quadTextureSprite ="GFX_98_start_bg"
+			alwaystransparent = yes
 		}
+
+		clipping = no
+
+		iconType = {
+			name = "WINDOWS98T"
+			quadTextureSprite ="GFX_windows98"
+			position = { x=12 y =11}
+		}
+
+		ButtonType = {
+            name = "ASPF_QQADD"
+            position = { x=63 y=61 }
+            quadTextureSprite ="GFX_98startwindowbutton"
+            web_link = "https://qun.qq.com/universal-share/share?ac=1&authKey=YfExOoI7CAHrtyIweP7f2gJ19j6Bd7en7Xteg7qQfn%2BTIojQFcV0pfEL0U3SvFO%2F&busi_data=eyJncm91cENvZGUiOiIxMDUxNTg5MjU4IiwidG9rZW4iOiJLUHRPNjNUMC96Q0swZzBqYi9OdU14T1N1NSt1M3U1UWdSMjlORnNTSi9aVVJqUVR3ZTZ3eWdrMmQ0UlFtK3lRIiwidWluIjoiMTgxNDg2ODk0OCJ9&data=NvAcKKkQcCvMt8NJhER8VMDwFnZeJWWoUXwyXEtCFby3Jvyi73c-DN3ke2Tid9WQPByK_Goi79Ce5RVtwLddpA&svctype=4&tempid=h5_group_info"
+            font = "hoi4_typewriter22"			
+			text = "ASPF_QQADD"				
+			clicksound = click_default			
+			oversound = ui_menu_over
+        }
+
+		ButtonType = {
+            name = "ASPF_ENCYCLOPEDIAS"
+            position = { x=63 y=11 }
+            quadTextureSprite ="GFX_98startwindowbutton"
+            web_link = ""
+            font = "hoi4_typewriter22"			
+			text = "ASPF_ENCYCLOPEDIAS"				
+			clicksound = click_default			
+			oversound = ui_menu_over
+        }
 			
 		ButtonType = {
 			name = "single_player_button"
-			position = { x = 16 y = 18 }
-			quadTextureSprite ="GFX_main_lobby_button"
-			font = "hoi_24header"			
+			position = { x = 63 y = 131 }
+			quadTextureSprite ="GFX_98startwindowbutton"
+			font = "hoi4_typewriter22"			
 			text = "FE_SINGLE_PLAYER"				
 			clicksound = click_default			
 			oversound = ui_menu_over
@@ -306,32 +362,34 @@ guiTypes = {
 
 		ButtonType = {
 			name = "multi_player_button"
-			position = { x = 16 y = 58}
-			quadTextureSprite ="GFX_main_lobby_button"
-			font = "hoi_24header"			
+			position = { x = 63 y = 181 }
+			quadTextureSprite ="GFX_98startwindowbutton"
+			font = "hoi4_typewriter22"			
 			text = "FE_MULTI_PLAYER"			
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 
 		@warn_icon_x = 280
-		iconType = {
-			name = "single_player_button_warn"
-			position = { x = @warn_icon_x y = 22 }
-			spriteType = "GFX_missing_dlc_warning_sign"
-		}
+		#iconType = {
+		#	name = "single_player_button_warn"
+		#	position = { x = @warn_icon_x y = 22 }
+		#	spriteType = "GFX_missing_dlc_warning_sign"
+		#}
 
 		instantTextBoxType = {
 
 			name ="version_label"
-			position = { x = 35 y = 411 }
+			position = { x = 205 y = 567 }
 			textureFile = ""
 			font = "hoi_18b"
+			text_color_code = b
 			borderSize = {x = 0 y = 0}
 			text = "ALPHA"	
 			format = centre
 			maxWidth = 250
 			maxHeight = 20	
+			
 		}
 
 		positionType = {
@@ -342,20 +400,20 @@ guiTypes = {
 		
 		ButtonType = {
 			name = "settings_button"
-			position = { x = 16 y = 98 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 63 y = 231 }
+			quadTextureSprite ="GFX_98startwindowbutton"	
 			buttonText = "OPTIONS"
-			buttonFont = "hoi_24header"
+			buttonFont = "hoi4_typewriter22"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
 		buttonType = {
 			name = "career_profile_button"
-			position = { x = 16 y = 138 }
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 63 y = 281 }
+			quadTextureSprite ="GFX_98startwindowbutton"
 			buttonText = "MENU_BAR_CAREER_PROFILE"
-			buttonFont = "hoi_24header"
+			buttonFont = "hoi4_typewriter22"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -371,37 +429,37 @@ guiTypes = {
 		
 		buttonType = {
 			name = "friends_button"
-			position = { x = 16 y = 178 }
-			quadTextureSprite ="GFX_main_lobby_button"
+			position = { x = 63 y = 331 }
+			quadTextureSprite ="GFX_98startwindowbutton"
 			buttonText = "MENU_BAR_FRIENDS"
-			buttonFont = "hoi_24header"
+			buttonFont = "hoi4_typewriter22"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 
 		ButtonType = {
 			name = "credits_button"
-			position = {  x = 16 y = 218 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = {  x = 63 y = 381 }
+			quadTextureSprite ="GFX_98startwindowbutton"	
 			buttonText = "FE_CREDITS"
-			buttonFont = "hoi_24header"
+			buttonFont = "hoi4_typewriter22"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
 		ButtonType = {
 			name = "nudge_button"
-			position = { x = 16 y = 258 }
-			quadTextureSprite ="GFX_main_lobby_button"	
+			position = { x = 63 y = 501 }
+			quadTextureSprite ="GFX_98startwindowbutton"	
 			buttonText = "Nudge!"
-			buttonFont = "hoi_24header"
+			buttonFont = "hoi4_typewriter22"
 		}
 
 		ButtonType = {
 			name = "exit_button"
-			position = { x = 16 y = 300 }
-			quadTextureSprite ="GFX_main_lobby_button"
-			font = "hoi_24header"			
+			position = { x = 63 y = 451 }
+			quadTextureSprite ="GFX_98startwindowbutton"
+			font = "hoi4_typewriter22"			
 			text = "FE_EXIT"			
 			clicksound = click_default
 			oversound = ui_menu_over
@@ -409,14 +467,23 @@ guiTypes = {
 		}
 
 		iconType = {
+			name = "98starticons"
+			position = { x = 91 y = 257 }
+			spriteType = "GFX_98starticons"
+			centerposition = yes
+			orientation = upper_left
+			alwaysTransparent = yes
+		}
+
+		iconType = {
 			name = "subscription_divider"
-			position = { x = 4 y = 336 }
+			position = { x = 4000 y = 336 }
 			spriteType = "GFX_main_lobby_divider"
 		}
 
 		containerWindowType = {
 			name = "subscription_widget"
-			position = { x = 16 y = 352 }
+			position = { x = 16000 y = 352 }
 			size = { width = 288 height = 108 }
 
 			ButtonType = {
@@ -431,7 +498,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "subscription_widget_subscribed"
-			position = { x = 16 y = 352 }
+			position = { x = 16000 y = 352 }
 			size = { width = 288 height = 108 }
 
 			ButtonType = {
@@ -514,7 +581,7 @@ guiTypes = {
 		}
         containerWindowType = {
             name = "first_row"
-			position = { x=48 y=-17 }
+			position = { x=48000 y=-17 }
             ButtonType = {
                 name = "homepage_button"
                 position = { x=0 y=0 }
@@ -552,7 +619,7 @@ guiTypes = {
         }
         containerWindowType = {
             name = "second_row"
-			position = { x=30 y=19 }
+			position = { x=30000 y=19 }
             ButtonType = {
                 name = "bluesky_button"
                 position = { x=0 y=0 }

@@ -75,7 +75,7 @@ guiTypes = {
 		name = "ToolTip"
 		#textureFile = "gfx\\interface\\transparency.tga"
 		textureFile = "gfx\\interface\\tiles\\tiles_dialog.tga"
-		font = "cg_16b"
+		font = "Youhei"
 		borderSize = { x=18 y=18 }
 		position = { x= 560 y=10 }
 		maxWidth = 400 #600 #320
@@ -521,7 +521,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "error_log_win"
-		position = { x=-192 y=-30}	
+		position = { x=-198 y=-30}	
 		Orientation = lower_right
 
 		buttonType = {
@@ -535,7 +535,7 @@ guiTypes = {
 		buttonType = {
 			name = "error_log_button"
 			quadTextureSprite = "GFX_error_log_button"
-			position = { x= 0 y = 00 }
+			position = { x= 0 y = 100 }
 			text = "ERROR"
 			buttonFont = "hoi_18mbs"
 			Orientation = "LOWER_RIGHT"
@@ -574,6 +574,53 @@ guiTypes = {
 			quadTextureSprite ="GFX_in_game_menu_dark_overlay"
 		}
 	}
+
+	extendedScrollbarType = {
+        name = "bottom_horizontal_slider_2"
+        position = { x = 0 y = -6 }
+        size = { width = 14 height = 7 }
+        tileSize = { width = 14 height = 7}
+        maxValue =1
+        minValue =0
+        stepSize =0.01
+        startValue = 0
+        horizontal = yes
+        orientation = lower_left
+        origo = lower_left
+
+        background = {
+            name = "Background"    
+            quadTextureSprite = "GFX_scroll_track_horisontal_2"
+            position = { x=-2 y = 20000 }    
+        }
+        
+        slider = {
+            name = "Slider"    
+            quadTextureSprite = "GFX_scroll_drager_2"
+            position = { x=0 y = 0 }  
+			size = { width = 14 height = 7 } 
+			clipping = yes         
+        }
+
+        #track = {
+        #    name = "Track"
+        #    quadTextureSprite = "GFX_scroll_track_horisontal_2"
+        #    position = { x=0 y = 3 }
+        #   alwaystransparent = yes
+        #}    
+
+        #decreaseButton = {
+            #name = "Decrease"
+            #quadTextureSprite = "GFX_scroll_left_2"
+            #position = { x=3 y = 1 }
+        #}
+        
+        #increaseButton = {
+           # name = "Increase"
+           # quadTextureSprite = "GFX_scroll_right_2"
+           # position = { x=-19 y = -17 }
+       # }
+    }
 }
 
 default_clicksound = "click_default"

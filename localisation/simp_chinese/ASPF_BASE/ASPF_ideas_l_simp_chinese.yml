@@ -34,13 +34,12 @@
  laws_MO_GEN03: "志愿义务结合"
  laws_MO_GEN03_desc: "国虽大，好战必亡；天下虽安，忘战必危\n——《司马法》"
  laws_MO_GEN02: "适龄义务征召"
- laws_MO_GEN02_desc: "战争让征服者获得对被征服者提出任何要求的权利\n——尤里乌斯·凯撒
+ laws_MO_GEN02_desc: "战争让征服者获得对被征服者提出任何要求的权利\n——尤里乌斯·凯撒"
  laws_MO_GEN01: "全体强制义务"
  laws_MO_GEN01_desc: "死神在勇敢者的马刀和刺刀前退却\n——苏沃洛夫"
-
-
+ 
  # 贸易法律 #
- ASPF_laws_TR_AVAILABLE_TT: "贸易法律不能被手动修改。"
+ ASPF_LAWS_TR_AVAILABLE_TT: "贸易法律不能被手动修改。"
  # gen
  laws_TR_GEN05: "完全关闭贸易"
  laws_TR_GEN05_desc: "当外国商品涌入时，我们的工人将沦为乞丐\n——亨利·克莱"
@@ -54,7 +53,7 @@
  laws_TR_GEN01_desc: "国际贸易是和平最强大的引擎\n——理查德·科布登"
  
  # 国安法律 #
- ASPF_laws_NS_AVAILABLE_TT: "国安法律不能被手动修改。"
+ ASPF_LAWS_NS_AVAILABLE_TT: "国安法律不能被手动修改。"
  # gen
  laws_NS_GEN05: "人权自由保障"
  laws_NS_GEN04: "适度公安管理"
@@ -63,7 +62,7 @@
  laws_NS_GEN01: "国家战时管制"
  
  # 劳工法律 #
- ASPF_laws_LR_AVAILABLE_TT: "劳工法律不能被手动修改。"
+ ASPF_LAWS_LR_AVAILABLE_TT: "劳工法律不能被手动修改。"
  # gen
  laws_LR_GEN05: "工人奴化权利"
  laws_LR_GEN04: "工人有限权利"
@@ -72,7 +71,7 @@
  laws_LR_GEN01: "工人自由权利"
  
  # 民族法律 #
- ASPF_laws_NH_AVAILABLE_TT: "民族法律不能被手动修改。"
+ ASPF_LAWS_NH_AVAILABLE_TT: "民族法律不能被手动修改。"
  # gen
  laws_NH_GEN05: "放逐少数民族"
  laws_NH_GEN04: "民族有限权利"

@@ -1,0 +1,50 @@
+ideas = {
+
+	country = {
+		ZZZ_110X90_1 = {
+			picture = ZZZ_110X90
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.3
+			}
+			rule = {
+			}
+		}
+		ZZZ_110X90_2 = {
+			picture = ZZZ_110X90
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.3
+			}
+			rule = {
+			}
+		}
+		ZZZ_110X90_3 = {
+			picture = ZZZ_110X90
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.3
+			}
+			rule = {
+			}
+		}
+	}
+}

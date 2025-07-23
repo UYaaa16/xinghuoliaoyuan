@@ -1,0 +1,7 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_idea_ZZZ_110X90"
+		texturefile = "gfx/icons/spirit/ZZZ/110X100.png"
+	}
+}

@@ -1,0 +1,82 @@
+﻿capital = 608 # Peking
+
+# oob = "PRC_1998_oob"
+
+set_research_slots = 4
+
+# Starting tech
+set_technology = {
+# 等科技出来再写
+}
+set_politics = {
+	ruling_party = AUTHORITARIANSOCIALISM
+	last_election = "1998.1.1"
+    #election_frequency = 60
+	elections_allowed = no
+}
+
+set_popularities = {
+	AUTHORITARIANSOCIALISM = 100
+}
+
+# start_ideas
+add_ideas = {
+   PRC_laggingarmy01 # 落后的军队
+}
+# start_laws
+add_ideas = {
+    laws_MO_GEN03 # 兵役法律
+	laws_TR_GEN03 # 贸易法律
+	laws_IG_GEN04 # 移民法律
+}
+
+recruit_character = PRC_JiangZemin
+
+set_country_flag = secondleadershow_PRC_HuJintao # secondleader 胡锦涛
+# game_start_vars_setting
+  # Ec.
+    set_variable = { ROOT.ECCP_current_int = 60 } # 开局消费品占用比例
+    set_ECCP = yes
+    set_variable = { ROOT.ECPB = 91 } # 开局给民营工厂
+    EC_cre = yes
+	EC_ccp = yes
+	EC_cpe = yes
+	EC_cdg = yes
+	EC_ccp2 = yes
+	EC_ceg = yes
+	
+	# 历史17月经济总量
+	add_to_array = { ROOT.ECOA_numbers = 205 }
+	add_to_array = { ROOT.ECOA_numbers = 220 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 220 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 240 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 210 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 200 }
+	add_to_array = { ROOT.ECOA_numbers = 220 }
+	add_to_array = { ROOT.ECOA_numbers = 201 }
+	add_to_array = { ROOT.ECOA_numbers = 207 }
+	ECOA_graph = yes
+	
+	date_ECOA = yes
+
+2000.1.1 = {
+    if = {
+	    limit =  {
+			has_country_leader = {
+	            character = PRC_JiangZemin
+            }
+		}
+        set_country_leader_portrait = {
+	        ideology = AUTHORITARIANSOCIALISM
+	        portrait = GFX_portrait_PRC_JiangZemin_2000 # 给江泽民换脑袋
+        }
+	}
+}
