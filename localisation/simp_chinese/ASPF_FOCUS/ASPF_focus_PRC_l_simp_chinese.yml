@@ -67,7 +67,7 @@
  PRC_00_MR_AIR_R_desc: "1994年黄海对峙黄海对峙，中美战机暴露巨大代差。在1998·苏-27入华，中国空军的“代际跃升”时刻，用罐头换来的长空利剑，如何改写亚太天空？当1998年沈阳厂组装的苏-27刺破云霄，它承载的不仅是24吨钢铁，更是一个民族对制空权的救赎，它将填平二代机到三代机的代际鸿沟。"
  
  PRC_00_MR_AIR_02: "国产化战机配件"
-  PRC_00_MR_AIR_02_desc: "面对西方技术封锁和俄制装备的“卡脖子”困境，中国在战机配件领域正寻求从仿制到自主创新的突破性跨越。在航电与武器接口领域打破俄制系统枷锁，复合材料与风挡玻璃攻坚，为自主创新奠定基石。这是一场没有硝烟的“后勤战争”，从刹车盘到螺丝钉，中国用逆向创新撕开封锁网，证明“小配件决定大装备”的硬道理。西方封锁什么，我们就把它做成白菜价！"
+ PRC_00_MR_AIR_02_desc: "面对西方技术封锁和俄制装备的“卡脖子”困境，中国在战机配件领域正寻求从仿制到自主创新的突破性跨越。在航电与武器接口领域打破俄制系统枷锁，复合材料与风挡玻璃攻坚，为自主创新奠定基石。这是一场没有硝烟的“后勤战争”，从刹车盘到螺丝钉，中国用逆向创新撕开封锁网，证明“小配件决定大装备”的硬道理。西方封锁什么，我们就把它做成白菜价！"
  
  PRC_00_MR_AIR_03: "扩产新式国产战机"
  PRC_00_MR_AIR_03_desc: "多款新型国产战机进入量产或首飞阶段，标志着中国空军装备自主化进程加速，中国自主研制的第三代战斗机歼-10首飞成功。该机采用鸭式布局、翼身融合设计和数字电传飞控系统。这不仅快速提升了空军战斗力，更推动中国航空工业从“技术追随”转向“自主创新”。"
@@ -142,7 +142,7 @@
  PRC_01_FS_NEWYEAR: "新的一年" #######
  PRC_01_FS_NEWYEAR_desc: "雪落在1997年的最后一天，新一年的钟声即将敲响，在过去的1997年，香港顺利回归，中共十五大成功召开并制定了跨世纪的发展纲领，并且继承伟大的改革开放总设计师邓小平的遗志继续推进中国特色社会主义的建设。北京中南海传来国家主席江泽民的新年贺词。中国人民对中国与世界的未来充满信心。我们愿与各国人民一道，为创造一个和平、稳定、繁荣、进步的新世界而努力奋斗！"
  
- PRC_01_FS_AEE: "亚洲金融危机的影响"
+ PRC_01_FS_AEE: "防范亚洲金融危机"
  PRC_01_FS_AEE_desc: "亚洲金融危机对1998年中国的影响会是深远的一把“双刃剑”，它既带来严峻挑战和社会阵痛，引发城乡分化加剧以及下岗潮的沉重代价，又倒逼了国家不得不进行关键改革，是否会重塑了中国经济发展路径？但是无论如何这对于中国来讲都是一场不得不打的硬仗。"
  
  PRC_01_FS_IE: "加强金融监管"
@@ -189,3 +189,374 @@
  PRC_01_FS_RBT: "江从红龙"
  PRC_01_FS_RBT_desc: "当前线传来洪灾停止的消息时，这意味着历经千千万万个日夜，中华民族再一次的挺过来了！这条自中华民族诞生起便存在的河流——长江——再一次地被我们征服了！我们不怕任何天灾人祸！任何灾难在中华民族面前不过历史尘埃罢了…进行完了长篇感慨之后我们本应该进行总结报告。不过在总结报告之前，我们需要反思一个问题：为什么这次洪灾会突然爆发？为什么之前的大坝没有起任何作用？我们已经派往专家人员进行测查，而得出的结果不出我们所料……因此我们现在只有一种选择，即重新建造长江大坝。"
 
+
+
+ # PRC 02
+ # 第二阶段 SS
+ PRC_02_SS_01: ""  #######
+ PRC_02_SS_01_desc: ""
+
+ PRC_02_SS_IT_01: "" #######
+ PRC_02_SS_IT_01_desc: ""
+
+ PRC_02_SS_IT_L_01: ""
+ PRC_02_SS_IT_L_01_desc: ""
+
+ PRC_02_SS_IT_C_01: ""
+ PRC_02_SS_IT_C_01_desc: ""
+
+ PRC_02_SS_IT_R_01: ""
+ PRC_02_SS_IT_R_01_desc: ""
+
+ PRC_02_SS_IT_L_02: ""
+ PRC_02_SS_IT_L_02_desc: ""
+
+ PRC_02_SS_IT_L_03: ""
+ PRC_02_SS_IT_L_03_desc: ""
+
+ PRC_02_SS_IT_C_03: ""
+ PRC_02_SS_IT_C_03_desc: ""
+
+ PRC_02_SS_IT_C_02: ""
+ PRC_02_SS_IT_C_02_desc: ""
+
+ PRC_02_SS_IT_C_02_L: ""
+ PRC_02_SS_IT_C_02_L_desc: ""
+
+ PRC_02_SS_IT_C_02_R: ""
+ PRC_02_SS_IT_C_02_R_desc: ""
+
+ PRC_02_SS_IT_R_02: ""
+ PRC_02_SS_IT_R_02_desc: ""
+
+ PRC_02_SS_IT_R_03: ""
+ PRC_02_SS_IT_R_03_desc: ""
+
+ PRC_02_SS_IT_02: ""
+ PRC_02_SS_IT_02_desc: ""
+
+ PRC_02_SS_GR_01: "" #######
+ PRC_02_SS_GR_01_desc: ""
+
+ PRC_02_SS_GR_L_01: ""
+ PRC_02_SS_GR_L_01_desc: ""
+
+ PRC_02_SS_GR_L_02: ""
+ PRC_02_SS_GR_L_02_desc: ""
+
+ PRC_02_SS_GR_L_03: ""
+ PRC_02_SS_GR_L_03_desc: ""
+
+ PRC_02_SS_GR_C_01: ""
+ PRC_02_SS_GR_C_01_desc: ""
+
+ PRC_02_SS_GR_C_02: ""
+ PRC_02_SS_GR_C_02_desc: ""
+
+ PRC_02_SS_GR_C_03: ""
+ PRC_02_SS_GR_C_03_desc: ""
+
+ PRC_02_SS_GR_R_01: ""
+ PRC_02_SS_GR_R_01_desc: ""
+
+ PRC_02_SS_GR_R_02: ""
+ PRC_02_SS_GR_R_02_desc: ""
+
+ PRC_02_SS_GR_R_03: ""
+ PRC_02_SS_GR_R_03_desc: ""
+
+ PRC_02_SS_GR_02: ""
+ PRC_02_SS_GR_02_desc: ""
+
+ PRC_02_SS_GR_03: ""
+ PRC_02_SS_GR_03_desc: ""
+
+ PRC_02_SS_GR_ED_01: ""
+ PRC_02_SS_GR_ED_01_desc: ""
+
+ PRC_02_SS_GR_ED_02_L: ""
+ PRC_02_SS_GR_ED_02_L_desc: ""
+
+ PRC_02_SS_GR_ED_02_R: ""
+ PRC_02_SS_GR_ED_02_R_desc: ""
+
+ PRC_02_SS_GR_ED_03: ""
+ PRC_02_SS_GR_ED_03_desc: ""
+
+ PRC_02_SS_GR_ED_04_L: ""
+ PRC_02_SS_GR_ED_04_L_desc: ""
+
+ PRC_02_SS_GR_ED_05_L: ""
+ PRC_02_SS_GR_ED_05_L_desc: ""
+
+ PRC_02_SS_GR_ED_04_R: ""
+ PRC_02_SS_GR_ED_04_R_desc: ""
+
+ PRC_02_SS_GR_ED_05_R: ""
+ PRC_02_SS_GR_ED_05_R_desc: ""
+
+ PRC_02_SS_GR_ED_06: ""
+ PRC_02_SS_GR_ED_06_desc: ""
+
+ PRC_02_SS_GR_BC_01: ""
+ PRC_02_SS_GR_BC_01_desc: ""
+
+ PRC_02_SS_GR_BC_02_L: ""
+ PRC_02_SS_GR_BC_02_L_desc: ""
+
+ PRC_02_SS_GR_BC_03_L: ""
+ PRC_02_SS_GR_BC_03_L_desc: ""
+
+ PRC_02_SS_GR_BC_05_L: ""
+ PRC_02_SS_GR_BC_05_L_desc: ""
+
+ PRC_02_SS_GR_BC_06_L: ""
+ PRC_02_SS_GR_BC_06_L_desc: ""
+
+ PRC_02_SS_GR_BC_02_R: ""
+ PRC_02_SS_GR_BC_02_R_desc: ""
+
+ PRC_02_SS_GR_BC_03_C: ""
+ PRC_02_SS_GR_BC_03_C_desc: ""
+
+ PRC_02_SS_GR_BC_04_C: ""
+ PRC_02_SS_GR_BC_04_C_desc: ""
+
+ PRC_02_SS_GR_BC_06_C: ""
+ PRC_02_SS_GR_BC_06_C_desc: ""
+
+ PRC_02_SS_GR_BC_03_R: ""
+ PRC_02_SS_GR_BC_03_R_desc: ""
+
+ PRC_02_SS_GR_BC_L_04: ""
+ PRC_02_SS_GR_BC_L_04_desc: ""
+
+ PRC_02_SS_GR_BC_L_05: ""
+ PRC_02_SS_GR_BC_L_05_desc: ""
+
+ PRC_02_SS_GR_BC_R_04: ""
+ PRC_02_SS_GR_BC_R_04_desc: ""
+
+ PRC_02_SS_GR_BC_R_05: ""
+ PRC_02_SS_GR_BC_R_05_desc: ""
+
+ PRC_02_SS_GR_BC_06_R: ""
+ PRC_02_SS_GR_BC_06_R_desc: ""
+
+ PRC_02_SS_GR_LS_01: ""
+ PRC_02_SS_GR_LS_01_desc: ""
+
+ PRC_02_SS_GR_LS_03_A: ""
+ PRC_02_SS_GR_LS_03_A_desc: ""
+
+ PRC_02_SS_GR_LS_03_B: ""
+ PRC_02_SS_GR_LS_03_B_desc: ""
+
+ PRC_02_SS_GR_LS_03_C: ""
+ PRC_02_SS_GR_LS_03_C_desc: ""
+
+ PRC_02_SS_GR_LS_03_D: ""
+ PRC_02_SS_GR_LS_03_D_desc: ""
+
+ PRC_02_SS_GR_LS_05_L: ""
+ PRC_02_SS_GR_LS_05_L_desc: ""
+
+ PRC_02_SS_GR_LS_05_R: ""
+ PRC_02_SS_GR_LS_05_R_desc: ""
+
+ PRC_02_SS_GR_LS_06: ""
+ PRC_02_SS_GR_LS_06_desc: ""
+
+ PRC_02_SS_MC_01: "" #######
+ PRC_02_SS_MC_01_desc: ""
+
+ PRC_02_SS_MC_L_01: ""
+ PRC_02_SS_MC_L_01_desc: ""
+
+ PRC_02_SS_MC_C_01: ""
+ PRC_02_SS_MC_C_01_desc: ""
+
+ PRC_02_SS_MC_R_01: ""
+ PRC_02_SS_MC_R_01_desc: ""
+
+ PRC_02_SS_MC_L_02: ""
+ PRC_02_SS_MC_L_02_desc: ""
+
+ PRC_02_SS_MC_L_03: ""
+ PRC_02_SS_MC_L_03_desc: ""
+
+ PRC_02_SS_MC_C_03: ""
+ PRC_02_SS_MC_C_03_desc: ""
+
+ PRC_02_SS_MC_C_02: ""
+ PRC_02_SS_MC_C_02_desc: ""
+
+ PRC_02_SS_MC_C_02_L: ""
+ PRC_02_SS_MC_C_02_L_desc: ""
+
+ PRC_02_SS_MC_C_02_R: ""
+ PRC_02_SS_MC_C_02_R_desc: ""
+
+ PRC_02_SS_MC_R_02: ""
+ PRC_02_SS_MC_R_02_desc: ""
+
+ PRC_02_SS_MC_R_03: ""
+ PRC_02_SS_MC_R_03_desc: ""
+
+ PRC_02_SS_MC_02: ""
+ PRC_02_SS_MC_02_desc: ""
+ 
+ 
+ 
+ # PRC 03
+ # 第三阶段 TS
+ PRC_03_TS_FL_01: "" #######
+ PRC_03_TS_FL_01_desc: ""
+
+ PRC_03_TS_FL_02: ""
+ PRC_03_TS_FL_02_desc: ""
+
+ PRC_03_TS_FL_L_03: ""
+ PRC_03_TS_FL_L_03_desc: ""
+
+ PRC_03_TS_FL_L_04_L: ""
+ PRC_03_TS_FL_L_04_L_desc: ""
+
+ PRC_03_TS_FL_L_04_R: ""
+ PRC_03_TS_FL_L_04_R_desc: ""
+
+ PRC_03_TS_FL_L_05: ""
+ PRC_03_TS_FL_L_05_desc: ""
+
+ PRC_03_TS_FL_L_06: ""
+ PRC_03_TS_FL_L_06_desc: ""
+
+ PRC_03_TS_FL_L_07: ""
+ PRC_03_TS_FL_L_07_desc: ""
+
+ PRC_03_TS_FL_R_03: ""
+ PRC_03_TS_FL_R_03_desc: ""
+
+ PRC_03_TS_FL_R_04_L: ""
+ PRC_03_TS_FL_R_04_L_desc: ""
+
+ PRC_03_TS_FL_R_05_L: ""
+ PRC_03_TS_FL_R_05_L_desc: ""
+
+ PRC_03_TS_FL_R_04_R: ""
+ PRC_03_TS_FL_R_04_R_desc: ""
+
+ PRC_03_TS_FL_R_05_R: ""
+ PRC_03_TS_FL_R_05_R_desc: ""
+
+ PRC_03_TS_FL_R_06: ""
+ PRC_03_TS_FL_R_06_desc: ""
+
+ PRC_03_TS_FL_R_07: ""
+ PRC_03_TS_FL_R_07_desc: ""
+
+ PRC_03_TS_FL_08: ""
+ PRC_03_TS_FL_08_desc: ""
+
+ PRC_03_TS_FL_09: ""
+ PRC_03_TS_FL_09_desc: ""
+
+ PRC_03_TS_ED_01: "" #######
+ PRC_03_TS_ED_01_desc: ""
+
+ PRC_03_TS_ED_R_02_L: ""
+ PRC_03_TS_ED_R_02_L_desc: ""
+
+ PRC_03_TS_ED_R_03_L: ""
+ PRC_03_TS_ED_R_03_L_desc: ""
+
+ PRC_03_TS_ED_R_02_R: ""
+ PRC_03_TS_ED_R_02_R_desc: ""
+
+ PRC_03_TS_ED_R_03_R: ""
+ PRC_03_TS_ED_R_03_R_desc: ""
+
+ PRC_03_TS_ED_04: ""
+ PRC_03_TS_ED_04_desc: ""
+
+ PRC_03_TS_ED_05: ""
+ PRC_03_TS_ED_05_desc: ""
+
+ PRC_03_TS_ED_L_06: ""
+ PRC_03_TS_ED_L_06_desc: ""
+
+ PRC_03_TS_ED_R_06: ""
+ PRC_03_TS_ED_R_06_desc: ""
+
+ PRC_03_TS_ED_07_A: ""
+ PRC_03_TS_ED_07_A_desc: ""
+
+ PRC_03_TS_ED_07_B: ""
+ PRC_03_TS_ED_07_B_desc: ""
+
+ PRC_03_TS_ED_07_C: ""
+ PRC_03_TS_ED_07_C_desc: ""
+
+ PRC_03_TS_ED_07_D: ""
+ PRC_03_TS_ED_07_D_desc: ""
+
+ PRC_03_TS_ED_L_08: ""
+ PRC_03_TS_ED_L_08_desc: ""
+
+ PRC_03_TS_ED_R_08: ""
+ PRC_03_TS_ED_R_08_desc: ""
+
+ PRC_03_TS_ED_09: ""
+ PRC_03_TS_ED_09_desc: ""
+ 
+ 
+ 
+ # PRC 04
+ # 战一阶段 FW
+ PRC_04_FW_01: "" #######
+ PRC_04_FW_01_desc: ""
+
+ PRC_04_FW_02: ""
+ PRC_04_FW_02_desc: ""
+
+ PRC_04_FW_03_A: ""
+ PRC_04_FW_03_A_desc: ""
+
+ PRC_04_FW_03_B: ""
+ PRC_04_FW_03_B_desc: ""
+
+ PRC_04_FW_03_C: ""
+ PRC_04_FW_03_C_desc: ""
+
+ PRC_04_FW_04_A: ""
+ PRC_04_FW_04_A_desc: ""
+
+ PRC_04_FW_04_B: ""
+ PRC_04_FW_04_B_desc: ""
+
+ PRC_04_FW_04_C: ""
+ PRC_04_FW_04_C_desc: ""
+
+ PRC_04_FW_04_D: ""
+ PRC_04_FW_04_D_desc: ""
+
+ PRC_04_FW_05_A: ""
+ PRC_04_FW_05_A_desc: ""
+
+ PRC_04_FW_05_B: ""
+ PRC_04_FW_05_B_desc: ""
+
+ PRC_04_FW_05_C: ""
+ PRC_04_FW_05_C_desc: ""
+
+ PRC_04_FW_05_D: ""
+ PRC_04_FW_05_D_desc: ""
+
+ PRC_04_FW_06_A: ""
+ PRC_04_FW_06_A_desc: ""
+
+ PRC_04_FW_06_B: ""
+ PRC_04_FW_06_B_desc: ""
+
+ PRC_04_FW_07: ""
+ PRC_04_FW_07_desc: ""
