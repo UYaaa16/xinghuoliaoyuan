@@ -11,6 +11,7 @@ on_actions = {
 				EC_cdg = yes
 				EC_ccp2 = yes
 				ECOA_graph = yes
+				refresh_education_piechart = yes
 			}
 		}
 	}
@@ -18,7 +19,23 @@ on_actions = {
 		effect = {
 			every_country = {
 				limit = {
-					is_ai = no
+				    is_ai = yes
+				}
+				EC_cre = yes
+				EC_ccp = yes
+				EC_cpe = yes
+				EC_cdg = yes
+				EC_ccp2 = yes
+				ECOA_graph = yes
+				refresh_education_piechart = yes
+			}
+		}
+	}
+	on_monthly = {
+		effect = {
+			every_country = {
+				limit = {
+					#is_ai = no
 				}
 				EC_ceg = yes	
 				date_ECOA = yes

@@ -11,7 +11,7 @@ ideas = {
 			cost = 0
 			removal_cost = -1
 			level = 5
-			available = {
+			allowed_to_remove = {
 				custom_trigger_tooltip = {
 				    tooltip = ASPF_LAWS_TR_AVAILABLE_TT
 					always = no
@@ -41,14 +41,14 @@ ideas = {
 			cost = 0
 			removal_cost = -1
 			level = 4
-			available = {
+			allowed_to_remove = {
 				custom_trigger_tooltip = {
 				    tooltip = ASPF_LAWS_TR_AVAILABLE_TT
 					always = no
 				}
 			}
 			modifier = {
-				min_export = 0.2
+				min_export = 0.25
 				foreign_subversive_activites = -0.1
 				custom_modifier_tooltip = ASPF_LAWS_IG_GEN04_MODIFIER_ID_TT
 				hidden_modifier = {
@@ -68,14 +68,14 @@ ideas = {
 			cost = 0
 			removal_cost = -1
 			level = 3
-			available = {
+			allowed_to_remove = {
 				custom_trigger_tooltip = {
 				    tooltip = ASPF_LAWS_TR_AVAILABLE_TT
 					always = no
 				}
 			}
 			modifier = {
-				min_export = 0.4
+				min_export = 0.5
 				foreign_subversive_activites = -0.05
 				custom_modifier_tooltip = ASPF_LAWS_IG_GEN03_MODIFIER_ID_TT
 				hidden_modifier = {
@@ -95,14 +95,14 @@ ideas = {
 			cost = 0
 			removal_cost = -1
 			level = 2
-			available = {
+			allowed_to_remove = {
 				custom_trigger_tooltip = {
 				    tooltip = ASPF_LAWS_TR_AVAILABLE_TT
 					always = no
 				}
 			}
 			modifier = {
-				min_export = 0.6
+				min_export = 0.75
 				foreign_subversive_activites = 0.1
 				custom_modifier_tooltip = ASPF_LAWS_IG_GEN02_MODIFIER_ID_TT
 				hidden_modifier = {
@@ -122,14 +122,14 @@ ideas = {
 			cost = 0
 			removal_cost = -1
 			level = 1
-			available = {
+			allowed_to_remove = {
 				custom_trigger_tooltip = {
 				    tooltip = ASPF_LAWS_TR_AVAILABLE_TT
 					always = no
 				}
 			}
 			modifier = {
-				min_export = 0.8
+				min_export = 1
 				foreign_subversive_activites = 0.2
 				custom_modifier_tooltip = ASPF_LAWS_IG_GEN01_MODIFIER_ID_TT
 				hidden_modifier = {
